@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR3eh039/jc/v1/juan/0
+seq: 0
+front:
+  text: 張序余友洪君緝庵病棄舉業潛心醫學不數年得其奧嘗示所著虛損啟微採集精要辨論明晰非他方書所及或以多錄成方為議不知成方者規矩也規矩積古今而不可易有所變通視夫人之善用其巧緝庵此書真具有與人規矩不能使巧之微緝庵又最孝其學醫也雖因已病而實圖治其母夫人之疾始余嘗見其秤藥量水心極精審多語余藥性故余於醫道獨學緝庵而得者其所著敢易視耶況又為人之所不能易視者耶惜其亡後多致散逸恐不久為醫家覆瓿用矣特錄存之時乾隆辛巳小春中浣羅山張廷枚識自序陸宣公見古方必手抄錄範希文自以不為良相當為良醫余寢瘵也久倦於文史旁涉方書於虛損一症尤加體會自救也因以救人肱蓋三折矣歲壬申隨侍山陽官署暇輒以己意條疏數語積而成卷或亦啟微之論發古人之所未發而其方則仍採諸古古即不宜於今斟酌之增減之神而明之存其人也重九後三日病夫洪煒識於淮署之飲默軒
+  hash: sha256:2f760fedc4c7b15cbab9912df8cf71a572778289ec1e5d72c54aa75a0f71eabb
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3eh039_jc_000-d2.h1s1}
+  - {type: 'tls:head', offset: 207, content: '', id: KR3eh039_jc_000-d3.h1s1}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 虛損啟微
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eh039.xml
+hash: sha256:bdee0eef005f714d7f03e51b79c720b9a76fd0d719df1033f121df60660743f0

@@ -1,0 +1,981 @@
+canonical_identifier: bkk:krp/KR3eh039/v1
+canonical_location: https://kanripo.org/bkk/KR3eh039/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 虛損啟微
+  identifiers:
+    krp: KR3eh039
+  tags:
+    kr-categories: KR3eh
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eh039.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eh039_000.yaml, hash: 'sha256:b40cf1f020a4c2580bc1d50afe308095c5baa35aba26961c16faef9eb196f231'}
+  - {seq: 1, filename: KR3eh039_001.yaml, hash: 'sha256:af9c42dcd19c2f1d5fa19edd1284a1e45c021002ac653dabadb690a10e8a62a5'}
+  - {seq: 3, filename: KR3eh039_003.yaml, hash: 'sha256:e84e4f3847acc5bbbd8947d42e720749edec78ef44fef25d0b7fe1a134defd2c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eh039_000.markers.yaml, hash: 'sha256:287c1c27bda972997ac594b1a09c726b0190cb44cf6fb85dfded5d2d73e455f0'}
+  - {seq: 1, role: markers, filename: assets/KR3eh039_001.markers.yaml, hash: 'sha256:4288c2aa2b840a82a568ae487a402f5e5bcede6b91f4f0bea1a3a7ab1b05f327'}
+  - {seq: 3, role: markers, filename: assets/KR3eh039_003.markers.yaml, hash: 'sha256:cfaa4a1ac6ca79928810eec17ddec6170563aa0c089928e62006e7dd58bec2bc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eh039_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 207
+  label: 張序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh039_jc_000-d3.h1s1
+    span:
+    - front
+    - 207
+    - 346
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 9522
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 3145
+  label: 經義
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d3
+    span:
+    - body
+    - 3145
+    - 3433
+  label: 論證
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d4
+    span:
+    - body
+    - 3433
+    - 3652
+  label: 陰虛論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d5
+    span:
+    - body
+    - 3652
+    - 3845
+  label: 陽虛論治
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d6
+    span:
+    - body
+    - 3845
+    - 3963
+  label: 咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d7
+    span:
+    - body
+    - 3963
+    - 5024
+  label: 失血
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d8
+    span:
+    - body
+    - 5024
+    - 5181
+  label: 骨蒸
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d9
+    span:
+    - body
+    - 5181
+    - 5458
+  label: 遺精
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d10
+    span:
+    - body
+    - 5458
+    - 5672
+  label: 女人月閉
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d11
+    span:
+    - body
+    - 5672
+    - 6999
+  label: 諸虛見症
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d12
+    span:
+    - body
+    - 6999
+    - 7172
+  label: 論虛損勞瘵
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d13
+    span:
+    - body
+    - 7172
+    - 7670
+  label: 論虛損傳變
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d14
+    span:
+    - body
+    - 7670
+    - 8127
+  label: 論五勞七傷六極
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d15
+    span:
+    - body
+    - 8127
+    - 8350
+  label: 辨虛火
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d16
+    span:
+    - body
+    - 8350
+    - 8836
+  label: 論脈
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d17
+    span:
+    - body
+    - 8836
+    - 8902
+  label: 論爪
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d18
+    span:
+    - body
+    - 8902
+    - 8953
+  label: 論嚏
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d19
+    span:
+    - body
+    - 8953
+    - 9245
+  label: 虛損危候
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh039_jc_001-d4d20
+    span:
+    - body
+    - 9245
+    - 9522
+  label: 辨似損非損
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 9286
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 143
+  label: 六味地黃丸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d3
+    span:
+    - body
+    - 143
+    - 216
+  label: 八味丸崔氏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d4
+    span:
+    - body
+    - 216
+    - 408
+  label: 大補元煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d5
+    span:
+    - body
+    - 408
+    - 561
+  label: 左歸飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d6
+    span:
+    - body
+    - 561
+    - 788
+  label: 右歸飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d7
+    span:
+    - body
+    - 788
+    - 1165
+  label: 左歸丸新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d8
+    span:
+    - body
+    - 1165
+    - 1616
+  label: 右歸丸新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d9
+    span:
+    - body
+    - 1616
+    - 1668
+  label: 八珍湯局方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d10
+    span:
+    - body
+    - 1668
+    - 1733
+  label: 十全大補湯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d11
+    span:
+    - body
+    - 1733
+    - 1804
+  label: 人參養榮湯局方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d12
+    span:
+    - body
+    - 1804
+    - 1908
+  label: 五福飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d13
+    span:
+    - body
+    - 1908
+    - 1939
+  label: 七福飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d14
+    span:
+    - body
+    - 1939
+    - 1972
+  label: 獨參湯葛氏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d15
+    span:
+    - body
+    - 1972
+    - 2042
+  label: 養心湯醫統
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d16
+    span:
+    - body
+    - 2042
+    - 2205
+  label: 天王補心丹
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d17
+    span:
+    - body
+    - 2205
+    - 2294
+  label: 柏子養心丸集驗
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d18
+    span:
+    - body
+    - 2294
+    - 2394
+  label: 人參固本丸千金
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d19
+    span:
+    - body
+    - 2394
+    - 2591
+  label: 一陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d20
+    span:
+    - body
+    - 2591
+    - 2701
+  label: 加減一陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d21
+    span:
+    - body
+    - 2701
+    - 2824
+  label: 二陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d22
+    span:
+    - body
+    - 2824
+    - 2967
+  label: 三陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d23
+    span:
+    - body
+    - 2967
+    - 3213
+  label: 四陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d24
+    span:
+    - body
+    - 3213
+    - 3317
+  label: 五飲煎
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d25
+    span:
+    - body
+    - 3317
+    - 3465
+  label: 大營煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d26
+    span:
+    - body
+    - 3465
+    - 3574
+  label: 小營煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d27
+    span:
+    - body
+    - 3574
+    - 3811
+  label: 坎離交濟丹新制
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d28
+    span:
+    - body
+    - 3811
+    - 3867
+  label: 地六湯新制
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d29
+    span:
+    - body
+    - 3867
+    - 3970
+  label: 金鎖正元丹和劑
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d30
+    span:
+    - body
+    - 3970
+    - 4054
+  label: 金鎖思仙丹萬氏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d31
+    span:
+    - body
+    - 4054
+    - 4175
+  label: 水陸二仙丹經驗
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d32
+    span:
+    - body
+    - 4175
+    - 4258
+  label: 固精丸濟生
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d33
+    span:
+    - body
+    - 4258
+    - 4326
+  label: 固精丸直指
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d34
+    span:
+    - body
+    - 4326
+    - 4434
+  label: 家韭子丸三因
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d35
+    span:
+    - body
+    - 4434
+    - 4544
+  label: 豬肚丸經驗
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d36
+    span:
+    - body
+    - 4544
+    - 4670
+  label: 秘元煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d37
+    span:
+    - body
+    - 4670
+    - 4884
+  label: 固陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d38
+    span:
+    - body
+    - 4884
+    - 5016
+  label: 苓朮菟絲丸新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d39
+    span:
+    - body
+    - 5016
+    - 5097
+  label: 補中益氣湯東垣
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d40
+    span:
+    - body
+    - 5097
+    - 5245
+  label: 補陰益氣煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d41
+    span:
+    - body
+    - 5245
+    - 5351
+  label: 舉元煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d42
+    span:
+    - body
+    - 5351
+    - 5525
+  label: 歸脾湯濟生
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d43
+    span:
+    - body
+    - 5525
+    - 5552
+  label: 加味歸脾湯薛氏
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d44
+    span:
+    - body
+    - 5552
+    - 5613
+  label: 生脈散醫錄
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d45
+    span:
+    - body
+    - 5613
+    - 5638
+  label: 百合固金湯
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d46
+    span:
+    - body
+    - 5638
+    - 5701
+  label: 烏賊魚骨丸內經
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d47
+    span:
+    - body
+    - 5701
+    - 5804
+  label: 五物煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d48
+    span:
+    - body
+    - 5804
+    - 5942
+  label: 理中湯仲景
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d49
+    span:
+    - body
+    - 5942
+    - 6161
+  label: 理陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d50
+    span:
+    - body
+    - 6161
+    - 6216
+  label: 四味回陽飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d51
+    span:
+    - body
+    - 6216
+    - 6352
+  label: 六味回陽飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d52
+    span:
+    - body
+    - 6352
+    - 6566
+  label: 溫胃飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d53
+    span:
+    - body
+    - 6566
+    - 6716
+  label: 鎮陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d54
+    span:
+    - body
+    - 6716
+    - 7026
+  label: 壽脾煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d55
+    span:
+    - body
+    - 7026
+    - 7102
+  label: 一氣丹新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d56
+    span:
+    - body
+    - 7102
+    - 7133
+  label: 六氣煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d57
+    span:
+    - body
+    - 7133
+    - 7388
+  label: 保陰煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d58
+    span:
+    - body
+    - 7388
+    - 7556
+  label: 抽薪飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d59
+    span:
+    - body
+    - 7556
+    - 7643
+  label: 徙薪飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d60
+    span:
+    - body
+    - 7643
+    - 7759
+  label: 清化飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d61
+    span:
+    - body
+    - 7759
+    - 7787
+  label: 秦艽鱉甲散
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d62
+    span:
+    - body
+    - 7787
+    - 7811
+  label: 柴胡梅連丸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d63
+    span:
+    - body
+    - 7811
+    - 7917
+  label: 逍遙飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d64
+    span:
+    - body
+    - 7917
+    - 8061
+  label: 金水六君煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d65
+    span:
+    - body
+    - 8061
+    - 8175
+  label: 貝母丸新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d66
+    span:
+    - body
+    - 8175
+    - 8357
+  label: 一柴胡飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d67
+    span:
+    - body
+    - 8357
+    - 8529
+  label: 二柴胡飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d68
+    span:
+    - body
+    - 8529
+    - 8659
+  label: 三柴胡飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d69
+    span:
+    - body
+    - 8659
+    - 8778
+  label: 四柴胡飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d70
+    span:
+    - body
+    - 8778
+    - 8978
+  label: 五柴胡飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d71
+    span:
+    - body
+    - 8978
+    - 9134
+  label: 正柴胡飲新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d72
+    span:
+    - body
+    - 9134
+    - 9250
+  label: 柴陳煎新方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh039_jc_003-d5d73
+    span:
+    - body
+    - 9250
+    - 9286
+  label: 麥煎散
+  type: section
+  level: 2
+hash: sha256:9a26fdadd4f630c3452119058061ebd1bdebc61deaa546061185af2170bec365
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
