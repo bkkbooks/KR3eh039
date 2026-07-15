@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eh039/v1
 canonical_location: https://kanripo.org/bkk/KR3eh039/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 虛損啟微
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eh039_000.yaml, hash: 'sha256:bdee0eef005f714d7f03e51b79c720b9a76fd0d719df1033f121df60660743f0'}
-  - {seq: 1, filename: KR3eh039_001.yaml, hash: 'sha256:5605ff98baa09cdb9208d3efe89f41cd32ae1e74d809a52a15f702760552b66c'}
-  - {seq: 3, filename: KR3eh039_003.yaml, hash: 'sha256:a328c64f3bdf5730242e773468ce2e2e3c3bfd64db24b1c0e659b3787bbd4012'}
+  - {seq: 0, filename: KR3eh039_000.yaml, hash: 'sha256:b40cf1f020a4c2580bc1d50afe308095c5baa35aba26961c16faef9eb196f231'}
+  - {seq: 1, filename: KR3eh039_001.yaml, hash: 'sha256:9bab1798e851b69f60a8b990b2d1236c767259cb999c4aaba28226c6d05fb73a'}
+  - {seq: 3, filename: KR3eh039_003.yaml, hash: 'sha256:538466326e54dabb4f53a219c33682c4b17695d7e9fdd273cfa5527e6543a170'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh039_000.markers.yaml, hash: 'sha256:6c0babae46fd4b5b9440641de5b6ddf2e50182e4801245b1d845466391807594'}
-  - {seq: 1, role: markers, filename: assets/KR3eh039_001.markers.yaml, hash: 'sha256:ac0c737c8f3ffac2a263c2071c8a237e66632555a7a0b57af8dfc94125e49af9'}
-  - {seq: 3, role: markers, filename: assets/KR3eh039_003.markers.yaml, hash: 'sha256:81f4dcd950410eafa6e98304fdc28ae76afdb53a0b9eb2212b1d595ffa7abdc5'}
+  - {seq: 0, role: markers, filename: assets/KR3eh039_000.markers.yaml, hash: 'sha256:4a2e7fe6078b15bb4c8518582f7561aa3129375f2e88a9d9c28fbafebc5120b6'}
+  - {seq: 1, role: markers, filename: assets/KR3eh039_001.markers.yaml, hash: 'sha256:8b8605d9c7d06c4dd732f09718ae653336af7de0ff3fcfac9a2182c422559e0f'}
+  - {seq: 3, role: markers, filename: assets/KR3eh039_003.markers.yaml, hash: 'sha256:dedf5aff6358b78dc1e449e2f2b472504fa19c6b223a1ab702837d3a15913bd0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -975,4 +975,7 @@ table_of_contents:
   label: 麥煎散
   type: section
   level: 2
-hash: sha256:98909e3093dc2a8a625a48830f73ae72ca081f60459fdc1ae6896eee0148553e
+hash: sha256:9b9d5658444deaf5c303c99f82ddc7edef582739ecf8595616ac09b0ef997148
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
