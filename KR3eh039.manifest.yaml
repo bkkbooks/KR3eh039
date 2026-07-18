@@ -22,8 +22,8 @@ assets:
   - {seq: 3, filename: KR3eh039_003.yaml, hash: 'sha256:538466326e54dabb4f53a219c33682c4b17695d7e9fdd273cfa5527e6543a170'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3eh039_000.markers.yaml, hash: 'sha256:4a2e7fe6078b15bb4c8518582f7561aa3129375f2e88a9d9c28fbafebc5120b6'}
-  - {seq: 1, role: markers, filename: assets/KR3eh039_001.markers.yaml, hash: 'sha256:8b8605d9c7d06c4dd732f09718ae653336af7de0ff3fcfac9a2182c422559e0f'}
-  - {seq: 3, role: markers, filename: assets/KR3eh039_003.markers.yaml, hash: 'sha256:dedf5aff6358b78dc1e449e2f2b472504fa19c6b223a1ab702837d3a15913bd0'}
+  - {seq: 1, role: markers, filename: assets/KR3eh039_001.markers.yaml, hash: 'sha256:cd9b60cb31be9db7060a979d4578e52847b0b712bcab6433a0edec339b7e04c9'}
+  - {seq: 3, role: markers, filename: assets/KR3eh039_003.markers.yaml, hash: 'sha256:f05c44bb44ef2c7d07468ce8b07b02c8358f3d91ecbee34a9468308f7c0fe678'}
 table_of_contents:
 - ref:
     seq: 0
@@ -975,7 +975,7 @@ table_of_contents:
   label: 麥煎散
   type: section
   level: 2
-hash: sha256:9b9d5658444deaf5c303c99f82ddc7edef582739ecf8595616ac09b0ef997148
+hash: sha256:7a70e99cb28215b83a03e5c9af8474c61f91878f13bac1e6b928c9bfb4be14d3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
